@@ -860,22 +860,22 @@
     "answers": [
       {
         "isCorrect": false,
-        "text": "The referee should issue a red card for a group 2 offence.",
+        "text": "Penalize a group 2 offence and annul any hit made by the fencer at fault",
         "explanation": "This is incorrect. According to t.29.3, touching the body wire with the non-sword hand is a group 1 offence, not a group 2 offence. The penalty for a group 1 offence should be applied, and any hit made by the fencer is annulled."
       },
       {
         "isCorrect": true,
-        "text": "The referee should apply the penalty for a group 1 offence and annul any hit made by the fencer at fault.",
+        "text": "Penalize a group 1 offence and annul any hit made by the fencer at fault",
         "explanation": "This is correct. As per t.29.3, if a fencer touches any part of the electrical equipment (e.g., body wire) with their non-sword hand, it is considered a group 1 offence, and the referee must apply the corresponding penalty (a yellow card for a first offence in the bout, otherwise a red card). Additionally, any hit scored by the fencer at fault is annulled."
       },
       {
         "isCorrect": false,
-        "text": "The referee should only issue a verbal warning and continue the bout.",
+        "text": "Give only a verbal warning and continue the bout",
         "explanation": "This is incorrect. According to t.29.3, touching the body wire is a group 1 offence, which requires the referee to apply the penalty for a group 1 offence and annul any hit scored by the fencer, not just give a verbal warning."
       },
       {
         "isCorrect": false,
-        "text": "The referee should ignore the action if no hit was prevented.",
+        "text": "Ignore the action if no hit was prevented",
         "explanation": "This is incorrect. Even if no hit was prevented, touching the body wire with the non-sword hand is still a group 1 offence according to t.29.3, and the referee must apply the penalty for a group 1 offence and annul any hit scored by the offending fencer."
       }
     ],
@@ -1163,12 +1163,12 @@
     "answers": [
       {
         "isCorrect": true,
-        "text": "The referee penalizes the least serious fault first (first group offence for no under-plastron)",
+        "text": "The referee penalizes the least serious fault first (the missing under-plastron)",
         "explanation": "According to technical rule t.158, if a referee has to penalise a fencer who has committed several faults at the same time, he should penalise the least serious fault first."
       },
       {
         "isCorrect": false,
-        "text": "The referee penalizes the more serious fault first (second group offence for no weapon control mark)",
+        "text": "The referee penalizes the more serious fault first (the weapon without a control mark)",
         "explanation": "This is incorrect. The rules specify that the least serious fault should be penalized first. [See t.158]"
       },
       {
@@ -2173,17 +2173,17 @@
     "answers": [
       {
         "isCorrect": true,
-        "text": "Penalty for a 1st group offense",
+        "text": "1st group offense",
         "explanation": "According to technical rule t.172.2 and the table of offenses in t.170, if a fencer infringes the principle of not casting doubt on the referee's decision on a point of fact, they will be penalized for a 1st group offense: a yellow card for a first offence in the bout, or a red card if the fencer has already been penalized with a yellow or red card. [See t.172.2, t.170]"
       },
       {
         "isCorrect": false,
-        "text": "Red card for a 2nd group offense",
+        "text": "2nd group offense",
         "explanation": "This is incorrect. An unjustified appeal is a 1st group offense, not a 2nd group offense. [See t.172.2, t.170]"
       },
       {
         "isCorrect": false,
-        "text": "Black card for a 3rd group offense",
+        "text": "3rd group offense",
         "explanation": "This is incorrect. An unjustified appeal is a 1st group offense, not a 3rd group offense. [See t.172.2, t.170]"
       },
       {
