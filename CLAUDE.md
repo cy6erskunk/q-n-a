@@ -19,6 +19,7 @@ Development follows TDD: write tests first, then add the implementation to make 
   - `src/router.test.js` covers the screen routes (`parseRoute`, `routeHash`, `routePath`) `DIALOG_PATHS` and `rulePopupPath`
   - `src/rulePopupTracking.test.js` covers the pageviews for the rule article popup (`openRuleArticle`)
   - `src/dialogTracking.test.js` loads `index.html` with `quiz.js` wired up and checks the pageviews for the settings and sign-in/sign-up dialogs
+  - `src/questions.test.js` checks the penalty wording in `public/questions.json` (correct answers must not present a yellow card as the penalty for every 1st group offence)
   - `src/labels.test.js` covers question label filtering (`filterQuestionsByLabels`, persisted toggles) and validates the `labels` in `public/questions.json`
 - **E2E tests**: Playwright — `npx playwright test`
   - Config: `playwright.config.ts`, tests in `tests/`
