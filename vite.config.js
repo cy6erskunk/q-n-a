@@ -10,7 +10,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // exists on Vercel deployments, so it stays off for GitHub Pages and local builds.
 const vercelAnalytics = Boolean(process.env.VERCEL);
 
-const RULE_FILES = ['Technical_rules.md', 'Organisation_rules.md'];
+const RULE_FILES = ['Technical_rules.md', 'Organisation_rules.md', 'Material_rules.md'];
 const rulesDir = path.join(__dirname, 'docs/rules');
 
 // Serves/publishes the rules: raw markdown for the in-app article popups,

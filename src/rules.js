@@ -5,8 +5,11 @@ import { RULE_POPUP_ROUTE, rulePopupPath } from './router.js';
 
 const rulesCache = {};
 
+// Rule books by article prefix: t.38 (Technical), o.80 (Organisation), m.25 (Material).
+const RULE_FILES = { t: 'Technical_rules.md', o: 'Organisation_rules.md', m: 'Material_rules.md' };
+
 async function fetchRulesFile(type) {
-    const filename = type === 't' ? 'Technical_rules.md' : 'Organisation_rules.md';
+    const filename = RULE_FILES[type];
     if (rulesCache[filename]) return rulesCache[filename];
     const response = await fetch(`./rules/${filename}`);
     if (!response.ok) throw new Error(`Could not load ${filename} (${response.status})`);
@@ -33,8 +36,8 @@ export function extractArticle(markdown, articleRef) {
     return null;
 }
 
-// Pattern that matches rule article numbers (e.g. t.38, o.99.5, t.38.2.b)
-const ARTICLE_REF_RE = /\b([ot]\.\d+(?:\.\d+)*(?:\.[a-z])?)\b/g;
+// Pattern that matches rule article numbers (e.g. t.38, o.99.5, t.38.2.b, m.25.6)
+const ARTICLE_REF_RE = /\b([otm]\.\d+(?:\.\d+)*(?:\.[a-z])?)\b/g;
 
 function escapeHtml(text) {
     return text
@@ -143,14 +146,14 @@ export function renderExplanationHtml(text) {
     //   "[See t.41.1]"    /  "[See t.41.1 and t.165]"
     // We replace each article-number occurrence individually with a <button>.
     return escaped.replace(
-        /\b([ot]\.\d+(?:\.\d+)*(?:\.[a-z])?)\b/g,
+        ARTICLE_REF_RE,
         '<button class="rule-ref" data-article="$1">$1</button>'
     );
 }
 
 // Load and display an article in the rule popup dialog.
 export async function openRuleArticle(articleRef, dialog) {
-    const type = articleRef[0]; // 't' or 'o'
+    const type = articleRef[0]; // 't', 'o' or 'm'
     const titleEl = dialog.querySelector('.rule-dialog-title');
     const bodyEl = dialog.querySelector('.rule-dialog-body');
 

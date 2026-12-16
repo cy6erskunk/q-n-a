@@ -139,6 +139,16 @@ describe('renderExplanationHtml', () => {
         expect(result).toContain('<button class="rule-ref" data-article="o.80.3">o.80.3</button>');
     });
 
+    it('linkifies material article references', () => {
+        const result = renderExplanationHtml('Material Rules m.25.6 and m.4.');
+        expect(result).toContain('<button class="rule-ref" data-article="m.25.6">m.25.6</button>');
+        expect(result).toContain('<button class="rule-ref" data-article="m.4">m.4</button>');
+    });
+
+    it('does not treat units such as "5 m." or "cm.2" as material refs', () => {
+        expect(renderExplanationHtml('A 14 m. piste, 2 cm.3 wide')).not.toContain('rule-ref');
+    });
+
     it('linkifies article refs with sub-levels like t.38.2.b', () => {
         const result = renderExplanationHtml('[See t.38.2.b]');
         expect(result).toContain('<button class="rule-ref" data-article="t.38.2.b">t.38.2.b</button>');
@@ -221,6 +231,7 @@ describe('extractArticle on Technical_rules.md', () => {
 describe.each([
     ['Technical_rules.md', /^###\s+(t\.\d+)\s*$/gm],
     ['Organisation_rules.md', /^###\s+(o\.\d+)\s*$/gm],
+    ['Material_rules.md', /^###\s+(m\.\d+)\s*$/gm],
 ])('article boundaries in %s', (file, headerRe) => {
     const markdown = readFileSync(path.resolve(__dirname, `../docs/rules/${file}`), 'utf-8');
     const refs = [...markdown.matchAll(headerRe)].map(m => m[1]);
@@ -230,10 +241,11 @@ describe.each([
         line.length < 90 &&
         !/[.;:,…)|`]$/.test(line) &&
         !/^[-|>]/.test(line) &&
-        !/^[\d–\s]+$/.test(line); // bout-order rows like "1–2 6–2 1–4"
+        !/^[\d–\s]+$/.test(line) && // bout-order rows like "1–2 6–2 1–4"
+        !/^Figure \d/.test(line); // figure captions (Material rules)
 
     it('has article headers', () => {
-        expect(refs.length).toBeGreaterThan(100);
+        expect(refs.length).toBeGreaterThanOrEqual(60);
     });
 
     it.each(refs)('%s does not end with a stray title line', ref => {
@@ -264,5 +276,33 @@ describe('specific article fixes', () => {
 
     it('o.80 has a well-formed header', () => {
         expect(extractArticle(organisation, 'o.80')?.articleRef).toBe('o.80');
+    });
+});
+
+// ─── Material_rules.md (real data) ─────────────────────────
+
+describe('extractArticle on Material_rules.md', () => {
+    const markdown = readFileSync(path.resolve(__dirname, '../docs/rules/Material_rules.md'), 'utf-8');
+
+    it('has every article from m.1 to m.60, in order', () => {
+        const refs = [...markdown.matchAll(/^###\s+m\.(\d+)\s*$/gm)].map(m => Number(m[1]));
+        expect(refs).toEqual(Array.from({ length: 60 }, (_, i) => i + 1));
+    });
+
+    it.each([
+        ['m.1', '1 There are three types of weapon'],
+        ['m.4', '1 The maximum length of the handle'],
+        ['m.25', '1 Protection:'],
+        ['m.57', '1 The conductive piste must be made'],
+    ])('extracts %s as its own article', (ref, start) => {
+        const result = extractArticle(markdown, ref);
+        expect(result?.articleRef).toBe(ref);
+        expect(result.content.startsWith(start)).toBe(true);
+    });
+
+    it('falls back from a paragraph ref (m.25.6) to its article', () => {
+        const result = extractArticle(markdown, 'm.25.6');
+        expect(result.articleRef).toBe('m.25');
+        expect(result.content).toContain('approximately half the forearm');
     });
 });

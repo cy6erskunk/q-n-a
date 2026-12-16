@@ -51,3 +51,10 @@ describe('rule popup tracking', () => {
         expect(tracked()[1]).toEqual(['/rule-popup/t.41', { route: '/rule-popup' }]);
     });
 });
+
+describe('rule popup source', () => {
+    it('loads material articles from Material_rules.md', async () => {
+        await openRuleArticle('m.25.6', dialog);
+        expect(globalThis.fetch).toHaveBeenCalledWith('./rules/Material_rules.md');
+    });
+});

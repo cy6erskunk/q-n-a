@@ -10,6 +10,9 @@ export const RULE_PAGES = [
     { md: 'Organisation_rules.md', title: 'Organisation rules' },
     { md: 'Organisation_rules__toc.md', title: 'Organisation rules — Contents' },
     { md: 'Organisation_rules__index.md', title: 'Organisation rules — Index' },
+    { md: 'Material_rules.md', title: 'Material rules' },
+    { md: 'Material_rules__toc.md', title: 'Material rules — Contents' },
+    { md: 'Material_rules__index.md', title: 'Material rules — Index' },
 ].map(page => ({ ...page, html: page.md.replace(/\.md$/, '.html') }));
 
 const NAV = [
@@ -19,12 +22,19 @@ const NAV = [
     ['Organisation rules', 'Organisation_rules.html'],
     ['Contents', 'Organisation_rules__toc.html'],
     ['Index', 'Organisation_rules__index.html'],
+    ['Material rules', 'Material_rules.html'],
+    ['Contents', 'Material_rules__toc.html'],
+    ['Index', 'Material_rules__index.html'],
 ];
 
-// Same shape as the refs the quiz links (e.g. t.38, o.99.5, t.38.2.b).
-const ARTICLE_REF = /^([ot])\.(\d+)(?:\.\d+)*(?:\.[a-z])?\b/;
+const BOOK_FILES = { t: 'Technical_rules.html', o: 'Organisation_rules.html', m: 'Material_rules.html' };
+
+// Same shape as the refs the quiz links (e.g. t.38, o.99.5, t.38.2.b, m.25.6).
+const ARTICLE_REF = /^([otm])\.(\d+)(?:\.\d+)*(?:\.[a-z])?\b/;
 // Article headings, tolerating a stray space ("### o. 80").
-const ARTICLE_HEADING = /^([ot])\.\s*(\d+)$/;
+const ARTICLE_HEADING = /^([otm])\.\s*(\d+)$/;
+// Annexe headings of the Material rules ("# ANNEXE A TO THE MATERIAL RULES").
+const ANNEXE_HEADING = /^ANNEXE ([A-Z])\b/;
 
 function escapeHtml(text) {
     return String(text)
@@ -37,8 +47,7 @@ function escapeHtml(text) {
 // Link target for an article ref; sub-articles point at their top-level article.
 export function articleHref(ref) {
     const [, letter, num] = ARTICLE_REF.exec(ref);
-    const file = letter === 't' ? 'Technical_rules.html' : 'Organisation_rules.html';
-    return `${file}#${letter}${num}`;
+    return `${BOOK_FILES[letter]}#${letter}${num}`;
 }
 
 const marked = new Marked({
@@ -48,7 +57,7 @@ const marked = new Marked({
             name: 'articleRef',
             level: 'inline',
             start(src) {
-                const m = /\b[ot]\.\d/.exec(src);
+                const m = /\b[otm]\.\d/.exec(src);
                 return m ? m.index : undefined;
             },
             tokenizer(src) {
@@ -68,6 +77,10 @@ const marked = new Marked({
             if (m) {
                 const [, letter, num] = m;
                 return `<h${token.depth} id="${letter}${num}">${letter}.${num}</h${token.depth}>\n`;
+            }
+            const annexe = ANNEXE_HEADING.exec(token.text.trim());
+            if (annexe) {
+                return `<h${token.depth} id="annexe-${annexe[1].toLowerCase()}">${escapeHtml(token.text.trim())}</h${token.depth}>\n`;
             }
             return false; // fall back to the default renderer
         },
