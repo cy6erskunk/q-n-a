@@ -3392,5 +3392,1466 @@
       }
     ],
     "id": "26483fbb-c47c-4045-bb91-b25a276da856"
+  },
+  {
+    "question": "Fencer X retreats over the rear limit of the piste with both feet.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Award a hit to Fencer Y",
+        "explanation": "Correct. A competitor who crosses the rear limit of the piste with both feet has a hit scored against him. [See t.34, t.148]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Replace X on guard at the start of the 2-metre warning zone",
+        "explanation": "Incorrect. Crossing the rear limit with both feet is not just a replacement: a hit is scored against X. [See t.34]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Replace X on guard at the rear limit",
+        "explanation": "Incorrect. A hit is scored against the fencer who crosses the rear limit with both feet. [See t.34]"
+      }
+    ],
+    "id": "dfb35657-f4b6-4b46-b331-d8013a8e281e"
+  },
+  {
+    "question": "'Halt!' is called because Fencer X retreats with both feet behind the rear limit before Fencer Y's simple attack lands on the valid target. Y's attack started while X was still in front of the rear limit.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Award one hit to Y",
+        "explanation": "Correct. X crossing the rear limit with both feet gives a hit against X, and the phrase gives Y no more than that single hit. [See t.34]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Award two hits to Y",
+        "explanation": "Incorrect. Only one hit is awarded from a single phrase: the hit for crossing the rear limit. [See t.34]"
+      },
+      {
+        "isCorrect": false,
+        "text": "No hit is awarded",
+        "explanation": "Incorrect. Crossing the rear limit with both feet means a hit is scored against X. [See t.34]"
+      }
+    ],
+    "id": "8e652cba-0d9b-430a-909a-eb8b843dcf87"
+  },
+  {
+    "question": "While parrying Fencer Y's attack, Fencer X retreats with both feet behind the rear limit. X then makes an immediate riposte that lands on the valid target.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Award the hit to X",
+        "explanation": "Incorrect. X crossed the rear limit with both feet before the riposte, so a hit is scored against X. [See t.34]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Award a hit to Y",
+        "explanation": "Correct. A competitor who crosses the rear limit with both feet has a hit scored against him; X's later riposte does not count. [See t.34]"
+      },
+      {
+        "isCorrect": false,
+        "text": "No hit is awarded",
+        "explanation": "Incorrect. Crossing the rear limit with both feet gives a hit against X. [See t.34]"
+      }
+    ],
+    "id": "e970cb93-91a7-435a-9913-f4296535d8a1"
+  },
+  {
+    "question": "A fencer steps off the side of the piste with one foot. What do the rules direct the Referee to do?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Let the action continue",
+        "explanation": "Incorrect. When a fencer crosses a lateral boundary with one or both feet completely off the piste, the Referee must immediately call 'Halt!'. [See t.33.1]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Call 'Halt!' and apply the loss of ground",
+        "explanation": "Correct. The Referee must call 'Halt!', and a fencer who crosses a lateral boundary with one or both feet must step back one metre from where he left the piste. [See t.33.1, t.35.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Call 'Halt!' and replace the fencers in the centre of the piste without any penalty",
+        "explanation": "Incorrect. Crossing a lateral boundary with one or both feet costs the fencer one metre of ground. [See t.35.1]"
+      }
+    ],
+    "id": "16e12157-be3d-4845-8d44-f348469ec6b3"
+  },
+  {
+    "question": "At the start of a five-hit pool bout, the clock is set to:",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "6 minutes",
+        "explanation": "Incorrect. A pool bout lasts three minutes of effective fencing time. [See t.38.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "5 minutes",
+        "explanation": "Incorrect. A pool bout lasts three minutes of effective fencing time. [See t.38.2]"
+      },
+      {
+        "isCorrect": true,
+        "text": "3 minutes",
+        "explanation": "Correct. A pool bout ends when one fencer scores 5 hits or after three minutes of effective fencing time. [See t.38.1, t.38.2]"
+      }
+    ],
+    "id": "36aba89e-7cd6-4ce4-a2a9-8adce89d3657"
+  },
+  {
+    "question": "In which circumstances is a hit awarded after time has expired?",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Never",
+        "explanation": "Correct. At the end of fencing time the clock stops the bout and cuts off the apparatus; even a 'coup lancé' is not valid, and with wireless apparatus no hit after the end of time is awarded. [See t.44.1, t.44.2, t.44.4]"
+      },
+      {
+        "isCorrect": false,
+        "text": "If it is an immediate riposte",
+        "explanation": "Incorrect. Nothing after the end of fencing time counts, whatever the action. [See t.44]"
+      },
+      {
+        "isCorrect": false,
+        "text": "If the action began before time expired",
+        "explanation": "Incorrect. Only hits registered before the apparatus is cut off are kept; even a 'coup lancé' after the signal is not valid. [See t.44.1, t.44.2]"
+      }
+    ],
+    "id": "3564a5eb-be44-4be1-9655-d8c470779048"
+  },
+  {
+    "question": "If the clock fails during a bout, the Referee should:",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Keep the score and restart the clock from the beginning",
+        "explanation": "Incorrect. The Referee must estimate how much fencing time is left. [See t.44.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Keep the score and restart the clock with one minute remaining",
+        "explanation": "Incorrect. There is no fixed minute; the Referee estimates the time left. [See t.44.3]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Keep the score, estimate the time remaining and restart the bout from there",
+        "explanation": "Correct. Should the clock fail, the Referee must himself estimate how much fencing time is left and reset the time manually. [See t.44.3]"
+      }
+    ],
+    "id": "d743ad37-3105-49d2-b171-6ee08928961d"
+  },
+  {
+    "question": "Fencer X was penalised for causing unjustified interruptions in a previous bout of the pool. Early in the current bout, X does it again.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "X receives a YELLOW CARD",
+        "explanation": "Correct. Penalties are valid only for the bout in which they were given, so this is X's first 1st group offence in this bout. [See t.43.2, t.159, t.165]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a RED CARD",
+        "explanation": "Incorrect. Cards from an earlier bout do not carry over. [See t.159]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a BLACK CARD",
+        "explanation": "Incorrect. Improperly causing interruptions is a 1st group offence. [See t.43.2, t.170]"
+      }
+    ],
+    "id": "1ee2bd6b-f32f-4a0d-be10-622dd347ed41"
+  },
+  {
+    "question": "Fencer X appears physically incapable of continuing the bout. What should the Referee do?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Require X to withdraw",
+        "explanation": "Incorrect. The Referee cannot decide this alone: the decision belongs to the FIE Medical Commission delegate or the doctor on duty. [See t.45.1]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Have X withdraw only after the doctor on duty (or FIE Medical delegate) decides X cannot continue",
+        "explanation": "Correct. If the FIE Medical Commission delegate or, in his absence, the doctor on duty considers that the fencer cannot continue, he decides that the fencer should retire. [See t.45.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Ask X to withdraw, since fencers fence at their own risk",
+        "explanation": "Incorrect. Fencing at one's own risk does not let the Referee withdraw a fencer; the medical decision is made by the doctor. [See t.20.1, t.45.1]"
+      }
+    ],
+    "id": "31e566f5-c1d4-4efe-a6a7-d227e707a669"
+  },
+  {
+    "question": "Time expires in a pool bout before either fencer reaches 5 hits, and the score is not tied.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "The score is recorded as it stood when time expired",
+        "explanation": "Correct. The fencer with more hits wins and the actual score is recorded (VN – n). [See t.38.2.a]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Both scores are raised by one at a time until one fencer reaches 5",
+        "explanation": "Incorrect. The actual score achieved in the bout is recorded. [See t.38.2.a]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The leading fencer's score is raised to 5",
+        "explanation": "Incorrect. The actual score achieved is recorded, not raised to 5. [See t.38.2.a]"
+      }
+    ],
+    "id": "f2b5482a-e0ba-42b1-8879-12b28d3face7"
+  },
+  {
+    "question": "In a pool of six fencers, a fencer who wins three bouts has a victory index (V/M) of:",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "0.300",
+        "explanation": "Incorrect. In a pool of six each fencer fights five bouts: 3/5 = 0.600. [See o.73.2.b]"
+      },
+      {
+        "isCorrect": false,
+        "text": "0.500",
+        "explanation": "Incorrect. A fencer in a pool of six fights five bouts, not six: 3/5 = 0.600. [See o.73.2.b]"
+      },
+      {
+        "isCorrect": true,
+        "text": "0.600",
+        "explanation": "Correct. The index is victories divided by bouts fought; in a pool of six that is 3/5 = 0.600. [See o.73.2.b]"
+      }
+    ],
+    "id": "9d9ae55b-1775-4701-8535-8f97f09945fa"
+  },
+  {
+    "question": "A fencer finishes the pools with 20 hits scored and 10 hits received. The fencer's hits index (HS – HR) is:",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "-10",
+        "explanation": "Incorrect. The index is hits scored minus hits received: 20 – 10 = +10. [See o.73.2.d]"
+      },
+      {
+        "isCorrect": false,
+        "text": "0.5",
+        "explanation": "Incorrect. That is a ratio; the second index is the difference HS – HR = +10. [See o.73.2.d]"
+      },
+      {
+        "isCorrect": true,
+        "text": "+10",
+        "explanation": "Correct. The second index is the difference between hits scored and hits received: 20 – 10 = +10. [See o.73.2.d]"
+      }
+    ],
+    "id": "a86bfb21-90d8-448e-b60a-4529e1a4f511"
+  },
+  {
+    "question": "Two fencers both have a 0.600 victory index after the pools. Fencer X scored 23 hits and received 17; Fencer Y scored 21 and received 15. How are they ranked?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "They fence a 5-hit barrage",
+        "explanation": "Incorrect. There are no barrages for ranking after the pools; ties are separated by the indices. [See o.73]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X is ranked above Y",
+        "explanation": "Correct. V/M is equal and HS – HR is equal (+6 each), so the fencer who scored more hits, X with 23, is ranked higher. [See o.73.1, o.73.2.e]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Y is ranked above X",
+        "explanation": "Incorrect. With equal V/M and HS – HR, the fencer with more hits scored (X) is ranked higher. [See o.73.2.e]"
+      }
+    ],
+    "id": "94cbcd7b-8a1c-4238-a955-9aca8abede45"
+  },
+  {
+    "question": "After the pools, two qualified fencers have the same victory index, the same hits index and the same number of hits scored. How are they placed in the table?",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "They are tied, and their order is decided by drawing lots",
+        "explanation": "Correct. In cases of absolute equality the seeding order is decided by drawing lots. [See o.73.2.f]"
+      },
+      {
+        "isCorrect": false,
+        "text": "They fence a barrage to decide their order",
+        "explanation": "Incorrect. Ties after the pools are decided by drawing lots, not barrages. [See o.73.2.f, o.73.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The winner of their pool bout is placed higher",
+        "explanation": "Incorrect. Their head-to-head result is not used; absolute equality is decided by lot. [See o.73.2.f]"
+      }
+    ],
+    "id": "033e10f1-fc93-4bae-bbf4-9ac83abe1dd6"
+  },
+  {
+    "question": "How much rest must a fencer be given between consecutive bouts?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "2 minutes in pools; 5 minutes in direct elimination",
+        "explanation": "Incorrect. The rest is three minutes in pools and ten minutes in direct elimination. [See o.71.2, o.80.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "2 minutes in pools; 10 minutes in direct elimination",
+        "explanation": "Incorrect. The rest between two pool bouts is three minutes. [See o.71.2]"
+      },
+      {
+        "isCorrect": true,
+        "text": "3 minutes in pools; 10 minutes in direct elimination",
+        "explanation": "Correct. Three minutes between two consecutive pool bouts and ten minutes between two consecutive direct elimination bouts. [See o.71.2, o.80.3]"
+      }
+    ],
+    "id": "c2cef18e-759a-4924-8f9f-c797fba88250"
+  },
+  {
+    "question": "After a warning noted on the score-sheet, spectators (including coaches, trainers and an official who is not refereeing) again disturb the smooth running of the competition.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "The spectators, coaches, trainers and the official all receive a BLACK CARD",
+        "explanation": "Correct. Any person not on the piste who disturbs good order receives a YELLOW CARD valid for the whole competition and, at the second infringement, a BLACK CARD. [See t.109, t.168, t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Everyone receives a BLACK CARD except the official, who needs the Directoire Technique's agreement first",
+        "explanation": "Incorrect. The rule applies to any person not on the piste, officials included. [See t.109, t.168]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The fencer they support receives a RED CARD",
+        "explanation": "Incorrect. The penalty goes to the person disturbing order, not to the fencer. [See t.168]"
+      }
+    ],
+    "id": "0cb8f5db-20d9-466e-9b61-94397a327a7f"
+  },
+  {
+    "question": "Fencer X is so verbally abusive that the Referee cannot maintain order.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD",
+        "explanation": "Incorrect. Disturbing order on the piste is a 3rd group offence, and in the most serious cases the Referee may give a BLACK CARD at once. [See t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a RED CARD",
+        "explanation": "Incorrect. A RED CARD is the normal first penalty, but in the most serious cases the Referee may award a BLACK CARD immediately. [See t.137.2, t.170]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X receives a BLACK CARD",
+        "explanation": "Correct. Disturbing order on the piste is a 3rd group offence, and in the most serious cases the Referee may award a BLACK CARD immediately. [See t.108.2, t.137.2, t.170]"
+      }
+    ],
+    "id": "acd7ac33-32fc-4e4a-b5b8-5d68ea7fb8c5"
+  },
+  {
+    "question": "Fencer X refuses to obey the Referee after already being penalised for the same fault in the current bout.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD",
+        "explanation": "Incorrect. Refusing to obey the Referee is a 1st group offence; the second one in the bout is a RED CARD. [See t.165]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X receives a RED CARD",
+        "explanation": "Correct. Refusal to obey the Referee is a 1st group offence; a repeat in the same bout is penalised with a RED CARD. [See t.108, t.112, t.165, t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a BLACK CARD",
+        "explanation": "Incorrect. It is a 1st group offence, so the repeat gives a RED CARD. [See t.170]"
+      }
+    ],
+    "id": "7bbc31c4-f5ef-463e-a756-efded824e219"
+  },
+  {
+    "question": "During a pool, Fencer X is not present when first called to the piste, and only arrives ready to fence five minutes after that first call.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "X starts the bout 0-4 after receiving one YELLOW and four RED CARDS",
+        "explanation": "Incorrect. There are three calls at one-minute intervals; after the third call the fencer is eliminated. [See t.119]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X starts the bout 0-1 after a RED CARD",
+        "explanation": "Incorrect. X missed all three calls, which are one minute apart, so X is eliminated. [See t.119]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X is eliminated from the competition after three calls at one-minute intervals",
+        "explanation": "Correct. Yellow card at the first call, red card at the second call one minute later, and elimination at the third call one minute after that. [See t.119, t.170]"
+      }
+    ],
+    "id": "ef04122a-4796-4923-b1bd-dc48f547840b"
+  },
+  {
+    "question": "During the first period of a 15-hit direct elimination bout, the fencers show one minute of unwillingness to fight for the first time. What should the Referee do?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Call 'Halt!' and give both fencers a verbal warning",
+        "explanation": "Incorrect. Unwillingness to fight is sanctioned with P-cards. [See t.124]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Call 'Halt!', give both fencers a P-red card, and continue the period",
+        "explanation": "Correct. The first minute of unwillingness to fight gives both fencers a P-red card; the period continues. [See t.124.1, t.124.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Call 'Halt!', give both fencers a YELLOW CARD and go straight to the next period without the one-minute break",
+        "explanation": "Incorrect. That was an old rule; now both fencers get a P-red card and the period continues. [See t.124.1, t.124.3]"
+      }
+    ],
+    "id": "267c4a7a-1dba-4083-a944-45faa453753b"
+  },
+  {
+    "question": "In a direct elimination bout, both fencers have already received P-red cards for unwillingness to fight. A second minute of unwillingness to fight occurs. What should the Referee do?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Give each fencer a BLACK CARD",
+        "explanation": "Incorrect. Only one fencer receives a P-black card, and it is not a disciplinary BLACK CARD. [See t.124.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Give both fencers another P-red card and continue",
+        "explanation": "Incorrect. The second time, a P-black card decides the bout. [See t.124.1.b]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Give a P-black card to the fencer with the lower score (or, if the scores are equal, to the lower-seeded fencer); the other fencer wins",
+        "explanation": "Correct. The second time, the fencer with the lower score, or with equal scores the one with the lower initial seeding, receives a P-black card and loses the bout. [See t.124.1.b]"
+      }
+    ],
+    "id": "6d41ff28-18b1-4278-a5fa-21d2c39d7280"
+  },
+  {
+    "question": "With no penalties yet given, Fencer X deliberately lets Fencer Y score without trying to defend.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD",
+        "explanation": "Incorrect. Not fencing to one's utmost ability or favouring an opponent is a 4th group offence. [See t.128, t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a RED CARD",
+        "explanation": "Incorrect. Giving away hits is a 4th group offence, penalised with a BLACK CARD. [See t.128, t.169]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X receives a BLACK CARD",
+        "explanation": "Correct. Competitors must fence to their utmost ability without giving away hits; any infringement is a 4th group offence (BLACK CARD). [See t.128, t.169, t.170]"
+      }
+    ],
+    "id": "385f9a9e-a4d9-46e7-9d01-0c7899b9204e"
+  },
+  {
+    "question": "A YELLOW CARD indicates:",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "A warning valid for the bout",
+        "explanation": "Correct. A YELLOW CARD is a warning, valid for the bout (whether one or several encounters). [See t.162.1, t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "A warning valid for the whole pool",
+        "explanation": "Incorrect. Penalties are valid for the bout, not the pool. [See t.159]"
+      },
+      {
+        "isCorrect": false,
+        "text": "A hit for the opponent",
+        "explanation": "Incorrect. That is a RED CARD; a YELLOW CARD is only a warning. [See t.162]"
+      }
+    ],
+    "id": "07016dc5-9583-448a-a3e6-69505d5536ca"
+  },
+  {
+    "question": "Fencer X already has a YELLOW CARD in the current bout and commits a different offence from the same (1st) group.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "A hit previously scored by X is removed",
+        "explanation": "Incorrect. Penalties never remove hits already scored; a RED CARD adds a hit to the opponent. [See t.162.2]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X receives a RED CARD",
+        "explanation": "Correct. After a 1st group YELLOW CARD, any further 1st group offence in the same bout, the same or a different one, gives a RED CARD. [See t.165]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives another YELLOW CARD",
+        "explanation": "Incorrect. Only the first 1st group offence in a bout gives a YELLOW CARD. [See t.165]"
+      }
+    ],
+    "id": "ce992e53-a1b3-4a14-8ce1-5ad19cc8fe66"
+  },
+  {
+    "question": "A RED CARD given to a fencer indicates:",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "A penalty that counts for the bout",
+        "explanation": "Incorrect as a full answer: it is also a penalty hit for the opponent. [See t.159, t.162.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "A hit for the opponent",
+        "explanation": "Incorrect as a full answer: it also counts towards that fencer's penalties for the rest of the bout. [See t.159, t.162.2]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Both: a penalty that counts for the bout and a hit for the opponent",
+        "explanation": "Correct. Penalties are cumulative and valid for the bout, and a RED CARD adds a hit to the opponent's score. [See t.159, t.162.2]"
+      }
+    ],
+    "id": "ffb13fcb-b985-49b5-ac19-a742cb6762ca"
+  },
+  {
+    "question": "A BLACK CARD indicates:",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "A warning valid for the pool",
+        "explanation": "Incorrect. A BLACK CARD means exclusion. [See t.162.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Loss of the bout only",
+        "explanation": "Incorrect. A BLACK CARD excludes the fencer from the competition and suspends him. [See t.162.3]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Exclusion from the competition and suspension for the rest of the tournament and the following 60 days",
+        "explanation": "Correct. A BLACK CARD means exclusion from the competition, suspension for the remainder of the tournament and for the following 60 days of the active season. [See t.159, t.162.3]"
+      }
+    ],
+    "id": "eedf1056-099f-4dcd-ac69-286914be4e8b"
+  },
+  {
+    "question": "In a previous bout of the pool, Fencer X committed a 2nd group offence (RED CARD). With no other penalties in the current bout, X commits the same offence again.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "X receives a RED CARD",
+        "explanation": "Correct. Every 2nd group offence, including the first in a bout, is penalised with a RED CARD; cards from a previous bout do not carry over. [See t.159, t.166]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X is excluded from the competition",
+        "explanation": "Incorrect. Repeating a 2nd group offence does not lead to exclusion; it is another RED CARD. [See t.166, t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The Referee consults the Directoire Technique",
+        "explanation": "Incorrect. The penalty is within the Referee's competence: a RED CARD. [See t.164, t.166]"
+      }
+    ],
+    "id": "dad072a9-178d-41bf-9472-4ee75df8ead8"
+  },
+  {
+    "question": "A warning (YELLOW CARD) given to a person off the piste who disturbs order is valid for:",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "The bout",
+        "explanation": "Incorrect. For a person not on the piste the warning is valid for the whole competition. [See t.168.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The pool or team match",
+        "explanation": "Incorrect. It is valid for the whole competition. [See t.168.1]"
+      },
+      {
+        "isCorrect": true,
+        "text": "The whole competition",
+        "explanation": "Correct. The warning is valid for the whole competition; it is noted on the score-sheet and recorded by the Directoire Technique. [See t.168.1]"
+      }
+    ],
+    "id": "3aa4ea9c-44ba-42bc-a78a-308f66874e76"
+  },
+  {
+    "question": "When can a fencer appeal against the Referee's analysis of a phrase?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "When the Referee abstains",
+        "explanation": "Incorrect. The analysis of a phrase is a point of fact, and no appeal is allowed. [See t.172]"
+      },
+      {
+        "isCorrect": false,
+        "text": "When the Referee seems incompetent",
+        "explanation": "Incorrect. Decisions on a point of fact cannot be appealed. [See t.136.2, t.172.1]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Never, apart from a request for video refereeing",
+        "explanation": "Correct. No appeal can be made against the Referee's decision on a point of fact, such as the priority of a hit, except through video refereeing. [See t.172.1, t.172.2]"
+      }
+    ],
+    "id": "1acb57ba-9b3f-4f67-8a2d-b8d391d42be7"
+  },
+  {
+    "question": "When can a fencer appeal against the Referee's award of a hit?",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "When the Referee has misapplied a rule",
+        "explanation": "Correct. If the Referee is ignorant of or misunderstands a definite rule, or applies it contrary to the Rules, an appeal may be entertained. [See t.172.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "When the fencer disagrees with the analysis of the phrase",
+        "explanation": "Incorrect. The analysis of the phrase is a point of fact and cannot be appealed. [See t.172]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Never",
+        "explanation": "Incorrect. An appeal is possible when a rule has been misapplied. [See t.172.2]"
+      }
+    ],
+    "id": "64d58d1f-5a0c-4770-b057-f8f711f81653"
+  },
+  {
+    "question": "In an individual event, Fencer X makes an unjustified appeal against the Referee's analysis of a phrase, after already receiving a YELLOW CARD for causing corps à corps earlier in the bout.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD",
+        "explanation": "Incorrect. An unjustified appeal is a 1st group offence, and X already has a 1st group yellow card. [See t.165]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X receives a RED CARD",
+        "explanation": "Correct. An unjustified appeal casting doubt on a point of fact is a 1st group offence; after X's earlier 1st group yellow card it is a RED CARD. [See t.172.2, t.165, t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a BLACK CARD",
+        "explanation": "Incorrect. An unjustified appeal is a 1st group offence. [See t.170]"
+      }
+    ],
+    "id": "4f6fe9d4-3580-4f96-b073-080dc8f9a95a"
+  },
+  {
+    "question": "In a team match, Fencer X's team captain makes an unjustified appeal against the Referee's analysis of a phrase. Earlier in the bout X received a YELLOW CARD for leaving the piste without permission.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Award a hit to Fencer Y",
+        "explanation": "Correct. An unjustified appeal is a 1st group offence; following X's 1st group yellow card it is a RED CARD, a penalty hit for Y. [See t.172.2, t.173.2, t.174, t.165]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Remove a hit previously scored by X",
+        "explanation": "Incorrect. Penalties never remove hits; a RED CARD adds a hit to the opponent. [See t.162.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Exclude the team captain from the competition",
+        "explanation": "Incorrect. An unjustified appeal is a 1st group offence, not a cause for exclusion. [See t.170]"
+      }
+    ],
+    "labels": [
+      "team"
+    ],
+    "id": "1ab4aab0-ed89-4646-8718-06585efb0428"
+  },
+  {
+    "question": "In the third bout of a team match, the score is 12-12 when time expires.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "The score goes to 14-14 and the fencers fight for one more minute",
+        "explanation": "Incorrect. Only the last bout of the match goes to a deciding hit. [See t.41.3, t.41.5]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The bout is over and the score is raised to 15-15",
+        "explanation": "Incorrect. The score stays as it is when time expires. [See t.41.3]"
+      },
+      {
+        "isCorrect": true,
+        "text": "The bout is over at 12-12; the next pair fence until a team reaches 20 hits or their time expires",
+        "explanation": "Correct. If the intended score is not reached in 3 minutes, the next two fencers take up the score where it was left off and fence up to the next intended total. [See t.41.2, t.41.3]"
+      }
+    ],
+    "labels": [
+      "team"
+    ],
+    "id": "6c575153-eb9c-47ca-90f5-4548a02d2118"
+  },
+  {
+    "question": "The score reaches 15-9 for Fencer X during the first period of a direct elimination bout.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "The bout is over and X wins",
+        "explanation": "Correct. The bout ends when one fencer has scored 15 hits. [See t.40.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The current period continues until time expires; whoever leads then wins",
+        "explanation": "Incorrect. The bout ends as soon as a fencer reaches 15 hits. [See t.40.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Fencing continues until the end of the three periods; whoever leads then wins",
+        "explanation": "Incorrect. The bout ends as soon as a fencer reaches 15 hits. [See t.40.1]"
+      }
+    ],
+    "id": "b16849e7-92ab-45cd-bad3-3e0497b7e6b4"
+  },
+  {
+    "question": "Fencer X, seeded 27th in the direct elimination table, leads Fencer Y, seeded 6th, by 13-11 when time expires at the end of the third period.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "X wins",
+        "explanation": "Correct. When the nine minutes have passed, the fencer with more hits is declared the winner. [See t.40.1, t.40.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "As neither fencer has 15, fencing continues until someone scores 15",
+        "explanation": "Incorrect. The bout ends at the end of regulation time. [See t.40.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Y wins",
+        "explanation": "Incorrect. Seeding plays no part when the scores are different; the fencer with more hits wins. [See t.40.2]"
+      }
+    ],
+    "id": "975e077c-9022-4ae4-828b-2682d717c7af"
+  },
+  {
+    "question": "Fencer X (seeded 27th) and Fencer Y (seeded 6th) are tied 12-12 when time expires at the end of the third period of a table-of-32 bout.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "The Referee draws lots for priority; they fence one more minute; if nobody scores, the fencer with priority wins 12-12",
+        "explanation": "Correct. With equal scores the fencers fence for a deciding hit for up to one minute, after the Referee draws lots for the winner in case it is still equal; the real score is recorded. [See t.40.3, t.40.4]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The Referee draws lots for priority; they fence one more minute; if nobody scores, the fencer with priority wins 13-12",
+        "explanation": "Incorrect. The real score achieved is recorded, so it stays 12-12. [See t.40.4]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Priority goes to Y as the higher-seeded fencer; if nobody scores in the extra minute, Y wins 12-12",
+        "explanation": "Incorrect. Priority is decided by drawing lots, not by seeding. [See t.40.3]"
+      }
+    ],
+    "id": "0e1fcf31-570f-4436-80fb-adf94c466c88"
+  },
+  {
+    "question": "After the Referee awards a hit making the score 14-12, a spectator approaches the Referee and comments on the Referee's decisions.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Listen to the spectator only if he or she has no student in the bout",
+        "explanation": "Incorrect. No one may go near the piste or criticise the Referee during bouts. [See t.109]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Give the spectator a YELLOW CARD, valid for the competition, and note it on the score-sheet",
+        "explanation": "Correct. Any person not on the piste who disturbs good order receives a YELLOW CARD valid for the whole competition, noted on the score-sheet and recorded by the Directoire Technique. [See t.109, t.168.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Give the spectator a BLACK CARD",
+        "explanation": "Incorrect. A first infringement gets a YELLOW CARD; a BLACK CARD is for the second one, or immediately only in the most serious cases. [See t.168]"
+      }
+    ],
+    "id": "efefb115-d86d-4829-a9c5-a9a3742f81b1"
+  },
+  {
+    "question": "Fencer X has received a RED CARD for disturbing order on the piste. In the same bout, X parries the opponent's attack with the non-sword hand.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD",
+        "explanation": "Incorrect. Use of the non-sword hand is a 2nd group offence. [See t.29.1, t.166]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X receives a RED CARD",
+        "explanation": "Correct. Use of the non-sword hand is a 2nd group offence, always penalised with a RED CARD; it is not a second 3rd group offence, so it is not a BLACK CARD. [See t.29.1, t.166, t.167]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a BLACK CARD",
+        "explanation": "Incorrect. A BLACK CARD would follow a second 3rd group offence; the non-sword hand is a 2nd group offence. [See t.166, t.167]"
+      }
+    ],
+    "id": "24f87bd6-799f-4a7a-9a53-322a3d69ed85"
+  },
+  {
+    "question": "With no other penalties, Fencer X reports for a bout with a mask that bears a valid control mark, but the Referee sees that the second security device at the back of the mask is missing.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Start the bout, since the mask passed inspection",
+        "explanation": "Incorrect. A mask whose second security device is not securely fixed is a 1st group offence. [See t.71, t.72]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD and may fence with the mask as it is",
+        "explanation": "Incorrect. The fencer must obtain regulation equipment before fencing. [See t.71]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X receives a YELLOW CARD and must fix the security device or use another mask",
+        "explanation": "Correct. Appearing with a mask whose second security device is not securely fixed is a 1st group offence; the fencer must obtain regulation equipment within 5 minutes. [See t.71, t.165]"
+      }
+    ],
+    "id": "741e8b17-413e-4792-9e3e-46910f380ef7"
+  },
+  {
+    "question": "In a team match, Fencer #2 of Team X received a RED CARD for a violent hit in the first bout. In a later bout, Fencer #1 of Team X turns the back during a riposte.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Fencer #1 receives a YELLOW CARD",
+        "explanation": "Correct. Cards are given to the individual fencer at fault; Fencer #1 has no earlier penalty, so turning the back (1st group) gives a YELLOW CARD. Team-wide cards apply only to entering the piste enclosure without permission. [See t.27.2, t.165, t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Fencer #1 receives a RED CARD",
+        "explanation": "Incorrect. The red card was given to another fencer, Fencer #2; Fencer #1's first 1st group offence is a YELLOW CARD. [See t.165, t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Fencer #1 receives a BLACK CARD",
+        "explanation": "Incorrect. Turning the back is a 1st group offence. [See t.27.2, t.170]"
+      }
+    ],
+    "labels": [
+      "team"
+    ],
+    "id": "a333509b-31bb-42d0-aba5-bdd2ce6d02b5"
+  },
+  {
+    "question": "At épée, how are the 1.5 mm and 0.5 mm gauges used to test the point?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "The 1.5 mm gauge must fit; with the 0.5 mm gauge in place and the point pressed, a hit must register",
+        "explanation": "Incorrect. With the 0.5 mm gauge the apparatus must NOT register when the point is pressed. [See t.68.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The 1.5 mm gauge must not fit; with the 0.5 mm gauge in place and the point pressed, no hit may register",
+        "explanation": "Incorrect. The 1.5 mm gauge checks the total travel and must fit between the barrel and the tip. [See t.68.3]"
+      },
+      {
+        "isCorrect": true,
+        "text": "The 1.5 mm gauge must fit; with the 0.5 mm gauge in place and the point pressed, no hit may register",
+        "explanation": "Correct. The total travel is checked by inserting the 1.5 mm gauge, the residual travel by the 0.5 mm gauge, with which the apparatus must not register when the point is pressed. [See t.68.3]"
+      }
+    ],
+    "id": "b83c807a-4739-42dd-9111-2f11e71d9338"
+  },
+  {
+    "question": "Fencer X has just received a YELLOW CARD, and the weapon was confiscated, because it did not lift the test weight. X's spare épée is missing one of the screws that hold the point.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Let X fence with it, warning X that no hit can be annulled if the point comes off",
+        "explanation": "Incorrect. A weapon that does not conform to the rules cannot be used and is penalised. [See t.70, t.71]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Let X fence with it if the opponent agrees; X receives another YELLOW CARD",
+        "explanation": "Incorrect. The opponent cannot authorise non-regulation equipment, and a second 1st group offence gives a RED CARD. [See t.71, t.165]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X receives a RED CARD; the spare weapon is confiscated and X must get another weapon",
+        "explanation": "Correct. A second non-conforming weapon is a second 1st group offence in the bout (RED CARD), and the weapon is confiscated. [See t.70, t.71, t.165]"
+      }
+    ],
+    "id": "5efe0ad7-4667-4873-a06c-dedc4fe038d3"
+  },
+  {
+    "question": "What should be checked about an épée handle?",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "For orthopaedic grips, no covering (e.g. leather or tape) that could hide wires or switches; the hand may be fixed in only one position, with the thumb at most 2 cm from the guard",
+        "explanation": "Correct. Orthopaedic handles at épée may not be covered with any material that could hide wires or switches, and must fix one hand position with the extended thumb no more than 2 cm from the guard (Material Rules m.4.6). [See t.21.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The handle must be longer than 20 cm and its ends must be electrically insulated",
+        "explanation": "Incorrect. 20 cm is the MAXIMUM length of the handle at foil and épée (Material Rules m.4.1)."
+      },
+      {
+        "isCorrect": false,
+        "text": "For all handles, the ends must be electrically insulated; for orthopaedic grips, one hand position with the thumb at most 2 cm from the guard",
+        "explanation": "Incorrect. The insulation requirement is for sabre handles; the key épée check is that orthopaedic grips have no covering that could hide wires or switches (Material Rules m.4)."
+      }
+    ],
+    "id": "11c732fc-14cd-47b3-9893-82ba334e114d"
+  },
+  {
+    "question": "What should be checked inside an épée guard?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "The wires must be soldered to the socket, and there must be a security device for the bodywire",
+        "explanation": "Incorrect. The system inside the guard is free; what matters is that each wire has its own insulating sheath, there is padding, and the bodywire cannot come unplugged (Material Rules m.5, m.31.7)."
+      },
+      {
+        "isCorrect": false,
+        "text": "Both wires in a single insulating sheath, covered by padding, and a security device for the bodywire",
+        "explanation": "Incorrect. At épée each of the two wires must have its own insulating sheath (Material Rules m.5.2.d)."
+      },
+      {
+        "isCorrect": true,
+        "text": "Each wire in its own insulating sheath, padding inside the guard, no covering hiding wires on an orthopaedic handle, and a security device for the bodywire",
+        "explanation": "Correct. At épée the two wires must be protected by two insulating sheaths, the guard must contain padding, and the attachment must have a security device that prevents the bodywire becoming unplugged (Material Rules m.5.2, m.5.3, m.31.7)."
+      }
+    ],
+    "id": "02f06cef-9e28-454c-98a6-89ce65b26490"
+  },
+  {
+    "question": "May the épée be held by the pommel?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Yes, always",
+        "explanation": "Incorrect. A handle with a special device or orthopaedic shape must be held in the one position it fixes. [See t.21.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "No",
+        "explanation": "Incorrect. Without a special device or orthopaedic shape, the fencer may hold the handle any way he wishes. [See t.21.2]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Yes, but only if it does not have an orthopaedic grip",
+        "explanation": "Correct. If the handle has no special device or shape, it may be held in any way, including by the pommel; an orthopaedic handle must be held in its fixed position. [See t.21.2, t.21.3]"
+      }
+    ],
+    "id": "7a2595b5-704c-4380-962e-b533ba62ff16"
+  },
+  {
+    "question": "At épée, with no penalties given, Fencer X keeps causing corps à corps, but without jostling the opponent.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD",
+        "explanation": "Incorrect. Bringing about corps à corps, even several times, without jostling, brutality or violence is not a fault. [See t.25.3]"
+      },
+      {
+        "isCorrect": true,
+        "text": "No penalty, but the Referee calls 'Halt!' on contact; an action started after the corps à corps does not count",
+        "explanation": "Correct. The Referee must stop the bout whenever corps à corps occurs, but causing it without jostling or intent to avoid being hit is not penalised. [See t.23.3, t.25.1, t.25.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "No penalty, and 'Halt!' is called only once both fencers stop attacking",
+        "explanation": "Incorrect. When corps à corps occurs the Referee must stop the bout. [See t.25.1]"
+      }
+    ],
+    "id": "9b0fd74c-e18a-4469-a967-c8de49ad3b92"
+  },
+  {
+    "question": "Fencer X attacks with a flèche. Fencer Y parries and makes an immediate riposte as X passes. After passing Y, X starts a new action that hits Y. The apparatus shows a double hit.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Award the hit to Y",
+        "explanation": "Correct. A hit made after passing by the fencer who passed is annulled, but the immediate hit of the fencer who was attacked is valid. [See t.28.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Award a double hit",
+        "explanation": "Incorrect. X's hit after passing the opponent is annulled. [See t.28.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "No hit is awarded",
+        "explanation": "Incorrect. Y's immediate riposte is valid. [See t.28.2]"
+      }
+    ],
+    "id": "7e6a1598-5003-43a0-a7e7-dae048f5f742"
+  },
+  {
+    "question": "At épée, Fencer X attacks with a flèche and goes off the side of the piste with both feet just before the attack lands. Fencer Y's counter-attack started before X left the piste. The apparatus shows a double hit.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Award the hit to Y",
+        "explanation": "Correct. Everything after X crossed the boundary is annulled except a hit received by X from a simple and immediate action; at épée the hit of the fencer still on the piste counts even in a double. [See t.33.2, t.33.4]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Award a double hit",
+        "explanation": "Incorrect. X's hit arrived after X left the piste with both feet and is annulled. [See t.33.2, t.94.5]"
+      },
+      {
+        "isCorrect": false,
+        "text": "No hit is awarded",
+        "explanation": "Incorrect. At épée, Y's hit counts because Y stayed on the piste. [See t.33.4]"
+      }
+    ],
+    "id": "4e76d2ea-6379-4c9d-8229-ab19d1288c28"
+  },
+  {
+    "question": "What is the maximum curve allowed in an épée blade?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "No curve at all",
+        "explanation": "Incorrect. A uniform curve is allowed, but it must be less than 1 cm (Material Rules m.16.2)."
+      },
+      {
+        "isCorrect": true,
+        "text": "Less than 1 cm, near the centre of the blade",
+        "explanation": "Correct. Any curve must be uniform, less than 1 cm, only in the vertical plane and near the centre of the blade (Material Rules m.16.2)."
+      },
+      {
+        "isCorrect": false,
+        "text": "Less than 2 cm, near the centre of the blade",
+        "explanation": "Incorrect. The maximum is less than 1 cm (Material Rules m.16.2)."
+      }
+    ],
+    "id": "b338f85c-39d5-499c-8a95-1726c127b60c"
+  },
+  {
+    "question": "The épée spring must lift a test weight of how many grams?",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "500",
+        "explanation": "Incorrect. 500 g is the test weight for foil; at épée it is 750 g (Material Rules m.19)."
+      },
+      {
+        "isCorrect": true,
+        "text": "750",
+        "explanation": "Correct. At épée the spring of the point must lift a weight of 750 g. [See t.68.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "1000",
+        "explanation": "Incorrect. The épée test weight is 750 g (Material Rules m.19)."
+      }
+    ],
+    "id": "57f2f7cd-d846-4418-a316-13797dfb517c"
+  },
+  {
+    "question": "With no previous penalties, Fencer X arrives on the piste wearing a waist-length jacket that does not overlap the breeches.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "X receives a YELLOW CARD and must change the jacket",
+        "explanation": "Correct. The jacket must overlap the breeches by at least 10 cm on guard (Material Rules m.25.4.a); non-conforming clothing is a 1st group offence and must be replaced. [See t.64.3, t.71, t.165]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD but may keep the jacket",
+        "explanation": "Incorrect. The fencer must obtain regulation equipment before fencing. [See t.71]"
+      },
+      {
+        "isCorrect": false,
+        "text": "No penalty",
+        "explanation": "Incorrect. Non-conforming clothing is a 1st group offence. [See t.71]"
+      }
+    ],
+    "id": "10f8a852-df03-40db-ac4e-0af5d5370f6e"
+  },
+  {
+    "question": "No penalties have been given. Fencer X drags the épée point along the piste while retreating.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Call 'Halt!'; X receives a YELLOW CARD",
+        "explanation": "Correct. Pushing or letting the point drag on the piste during the bout is a 1st group offence. [See t.90.2, t.165, t.170]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Call 'Halt!'; X receives a RED CARD",
+        "explanation": "Incorrect. It is a 1st group offence, so the first offence is a YELLOW CARD. [See t.90.2, t.165]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Let fencing continue, since the point is dragged and not pushed",
+        "explanation": "Incorrect. Both pushing and letting the point drag are forbidden. [See t.90.2]"
+      }
+    ],
+    "id": "1d13283e-9550-4b30-84a2-7491bb3afc40"
+  },
+  {
+    "question": "Fencer X attacks, and the Referee clearly sees the apparatus register a hit while X's point is on Fencer Y's blade, in front of the guard. Tests reveal no rust, glue or other foreign substance on the blade.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Award the hit to X",
+        "explanation": "Incorrect. A hit on the opponent's weapon must not register; when it does, the hit is a fault of the equipment and is annulled. [See t.94.1, t.94.3]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Annul the hit only if the Referee can reproduce it",
+        "explanation": "Incorrect. The Referee clearly saw where the point landed; a hit registered by a hit on the weapon is annulled. [See t.94.1]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Annul the hit",
+        "explanation": "Correct. A hit registered by a hit on the opponent's guard or weapon is annulled; only oxidation, glue, paint or a loose tip on the weapon of the fencer hit would prevent the annulment. [See t.94.1, t.94.3]"
+      }
+    ],
+    "id": "f631cb45-ab0f-4dfe-809e-6d17b3c18090"
+  },
+  {
+    "question": "With no other penalties, Fencer X intentionally places the point on the floor outside the conductive piste to make the apparatus register and stop the bout.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD",
+        "explanation": "Incorrect. Intentionally causing the apparatus to register on a surface other than the opponent is a 2nd group offence. [See t.55.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X receives a YELLOW CARD, or a RED CARD if it happened in the last minute",
+        "explanation": "Incorrect. The time of the bout does not matter: it is always a 2nd group offence. [See t.55.2, t.166]"
+      },
+      {
+        "isCorrect": true,
+        "text": "X receives a RED CARD",
+        "explanation": "Correct. A competitor who intentionally causes the apparatus to register a hit on the ground or any surface other than the opponent is penalised as a 2nd group offence (RED CARD). [See t.55.2, t.166, t.170]"
+      }
+    ],
+    "id": "cdc7d347-b63a-48ff-b991-c7248afe476d"
+  },
+  {
+    "question": "Just after a second hit is scored against Fencer X, the floor cable connected to X's spool is found to be unplugged.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Annul both hits",
+        "explanation": "Incorrect. Only the last hit made before the fault was established can be annulled. [See t.56.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Annul no hits",
+        "explanation": "Incorrect. The last hit can be annulled when the fencer it was scored against was disadvantaged by the failure. [See t.56.1]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Annul the last hit",
+        "explanation": "Correct. Only the last hit made before the fault was established can be annulled, and only if the fencer hit was disadvantaged by the failure. [See t.56.1]"
+      }
+    ],
+    "id": "0009e740-9b35-402f-b19b-36845f3d5c2d"
+  },
+  {
+    "question": "Fencer Y scores a hit on Fencer X. X then shows the Referee that the bodywire has come unplugged from the socket inside the guard.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Award the hit to Y",
+        "explanation": "Correct. Failures caused by the competitor's bodywire being unplugged near the hand cannot justify annulling the hit registered against him. [See t.95.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Annul Y's hit",
+        "explanation": "Incorrect. An unplugged bodywire at the hand cannot justify annulment. [See t.95.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Annul Y's hit only if X's socket has a security device",
+        "explanation": "Incorrect. Only a missing security device at the back of the fencer (with the back plug unplugged) leads to annulment. [See t.95.1]"
+      }
+    ],
+    "id": "8d290df0-2c27-4ee2-8c5c-97e3ebfca9d9"
+  },
+  {
+    "question": "At épée, Fencer Y's hit registers. The Referee thinks it may have landed on X's hand; X claims it landed on the guard. Testing finds a small area of oxidation on X's guard that lets a hit register.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Award the hit to Y; X must replace the épée",
+        "explanation": "Correct. The hand is valid target at épée, and oxidation on the weapon of the fencer hit cannot justify annulling the hit registered against him. The faulty weapon should not stay in use. [See t.91, t.94.1, t.70]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Annul Y's hit",
+        "explanation": "Incorrect. Oxidation on the weapon of the fencer hit cannot justify annulment. [See t.94.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Call the technical expert and annul Y's hit if the oxidised area measures less than 50 ohms",
+        "explanation": "Incorrect. Whatever the measurement, oxidation on X's own weapon cannot justify annulling the hit. [See t.94.1]"
+      }
+    ],
+    "id": "10a1e84c-9546-4b10-b7da-4a127646e99f"
+  },
+  {
+    "question": "At épée, Fencer X is clearly hit on the chest but nothing registers. X's jacket is so soaked with sweat that it earths Fencer Y's hits.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Award the hit to Y, as the Referee clearly saw it arrive",
+        "explanation": "Incorrect. The Referee cannot award a hit that the apparatus did not register. [See t.54.2]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Have X change the jacket; no hit is awarded",
+        "explanation": "Correct. Only hits registered by the apparatus can be awarded, and the jacket must not prevent hits from registering, so X must change it. [See t.54.2, t.70]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Have X tape the handle of the weapon; no hit is awarded",
+        "explanation": "Incorrect. The problem is the jacket, which must be changed. [See t.54.2]"
+      }
+    ],
+    "id": "4a0d7103-22b0-4d02-afe8-b1f8f1403e97"
+  },
+  {
+    "question": "While a bout is in progress, the Referee notices a hole in the conductive piste that could affect the registering of hits.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Call 'Halt!' and have the hole repaired",
+        "explanation": "Correct. The Referee must not allow the bout to start or continue if the conductive piste has holes in it that might affect the proper registering of hits. [See t.47.2.k]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Wait for the next normal halt, then have the hole repaired",
+        "explanation": "Incorrect. The Referee must not let the bout continue with such a hole. [See t.47.2.k]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Wait until the bout is over, then have the hole repaired",
+        "explanation": "Incorrect. The bout must not continue while the hole might affect the registering of hits. [See t.47.2.k]"
+      }
+    ],
+    "id": "feb5377a-b90b-48d8-a569-f69354ca6403"
+  },
+  {
+    "question": "At épée, Fencer X and Fencer Y attack at the same moment and their points obviously meet, lighting both coloured lamps.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Call 'Halt!' and award a hit to both fencers",
+        "explanation": "Incorrect. Hits caused by the meeting of the points are disregarded. [See t.93]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Call 'Halt!' and give both fencers a RED CARD for hits not on the opponent",
+        "explanation": "Incorrect. The meeting of the points is accidental, not a deliberate hit on another surface. [See t.55.2, t.93]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Call 'Halt!', disregard both hits and replace the fencers where they were when the bout stopped",
+        "explanation": "Correct. Hits registered because the points met are disregarded, and when no hit is awarded the fencers are replaced where they were when the bout was interrupted. [See t.22.7, t.93]"
+      }
+    ],
+    "id": "2231b606-a6b6-4237-b6cb-58ef8c01fd28"
+  },
+  {
+    "question": "At épée, a double hit is registered. Fencer Y clearly hit Fencer X, but X's hit is doubtful because of an equipment failure.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Annul the double hit",
+        "explanation": "Incorrect. The fencer who made the established hit decides. [See t.94.5]"
+      },
+      {
+        "isCorrect": false,
+        "text": "X may choose to accept or annul the double hit",
+        "explanation": "Incorrect. It is the fencer who made the established hit, Y, who chooses. [See t.94.5]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Y may choose to accept or annul the double hit",
+        "explanation": "Correct. If a double hit is made of an established hit and a doubtful one, the fencer who made the established hit may accept the double hit or ask to have it annulled. [See t.94.5]"
+      }
+    ],
+    "id": "7f134b5b-e90b-4a8d-86d4-c8174f265ed6"
+  },
+  {
+    "question": "At épée, a double hit is registered. Fencer X is clearly hit, but X's point clearly hit the floor outside the conductive piste.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Annul the double hit",
+        "explanation": "Incorrect. Only the hit that was not valid is discarded; the valid hit is scored. [See t.94.5]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Award the hit to Y",
+        "explanation": "Correct. If a double hit is registered and one hit is not valid, such as a hit on the ground, only the valid hit is scored. [See t.93, t.94.5]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Y may choose to accept or annul the double hit",
+        "explanation": "Incorrect. That choice applies to a doubtful hit caused by equipment failure; a hit on the floor is simply not valid. [See t.94.5]"
+      }
+    ],
+    "id": "e5c0d351-2b4f-47bb-b84c-747282b20c0c"
+  },
+  {
+    "question": "At épée, in a pool bout before time has expired, the score is 4-4 and a double hit occurs.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Award a hit to each fencer (5-5), send them back to the on-guard lines and fence on until a single hit is scored",
+        "explanation": "Incorrect. At 4-4 at épée any double hit is not counted. [See t.38.1.b]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Award a hit to each fencer (5-5); the bout is over and the winner is decided by lot",
+        "explanation": "Incorrect. At 4-4 the fencers must fence for a deciding hit, and doubles do not count. [See t.38.1.b]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Do not count the double hit; the fencers stay where they are and fence on until a single hit is scored or time expires",
+        "explanation": "Correct. At épée at 4-4 the fencers fence for a deciding hit up to the time limit; any double hit is not counted and the fencers remain where they are. [See t.38.1.b]"
+      }
+    ],
+    "id": "5b564ec5-594a-430f-9a6f-98ffacf47919"
+  },
+  {
+    "question": "At épée, time expires with the score at 5-5 in a pool bout.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "The score goes back to 4-4; lots are drawn and one more minute is fenced",
+        "explanation": "Incorrect. The score can never reach 5-5 in a pool bout at épée. [See t.38.1.b]"
+      },
+      {
+        "isCorrect": true,
+        "text": "The score cannot reach 5-5 in a pool bout",
+        "explanation": "Correct. At 4-4 any double hit is not counted, so a pool bout cannot reach 5-5. [See t.38.1.b]"
+      },
+      {
+        "isCorrect": false,
+        "text": "The score stays 5-5; lots are drawn and one more minute is fenced",
+        "explanation": "Incorrect. At 4-4 doubles are not counted, so 5-5 is impossible. [See t.38.1.b]"
+      }
+    ],
+    "id": "28d80fcd-ade3-484a-b579-0597a985068e"
+  },
+  {
+    "question": "In the fifth bout of an épée team match the score is 24-24 with one minute left, and a double hit is scored.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Award the double hit; the score is 25-25 and the next bout starts",
+        "explanation": "Correct. Each bout lasts until one or both teams reach the intended total, so a double hit at 24-24 ends the relay at 25-25. Only the last bout of the match goes to a deciding hit. [See t.41.1, t.41.2, t.41.5]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Annul the double hit; the fencers must fence for a single hit",
+        "explanation": "Incorrect. The rule that doubles do not count at 4-4 applies to pool bouts. In a team relay, one or both teams may reach the total. [See t.38.1.b, t.41.2]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Award a single hit to the higher-seeded team",
+        "explanation": "Incorrect. Seeding never decides a hit. [See t.41]"
+      }
+    ],
+    "labels": [
+      "team"
+    ],
+    "id": "0363391b-f9dc-4157-8e9f-093c812a97b0"
+  },
+  {
+    "question": "At épée, with no penalties given, Fencer X has been hit without X's own hit registering. X presents the weapon for testing at once, and the Referee notices that one of the screws of the point is missing.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Stop the test and confiscate the weapon; do not annul the hit",
+        "explanation": "Correct. A badly fixed electric tip on the weapon of the fencer hit cannot justify annulling the hit, and the defective weapon is confiscated. [See t.70, t.72, t.94.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Continue the test and annul the hit if the weapon does not work; confiscate the weapon",
+        "explanation": "Incorrect. A badly fixed tip on X's own weapon cannot justify annulment. [See t.94.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Stop the test, give X a YELLOW CARD and confiscate the weapon",
+        "explanation": "Incorrect. A defect that can arise during the bout is not penalised. [See t.72]"
+      }
+    ],
+    "id": "92e98bcb-c99e-4c28-bac0-09b244a7ef12"
+  },
+  {
+    "question": "At épée, Fencer X attacks with an advance-lunge. Fencer Y counter-attacks while retreating and steps off the side of the piste with one foot during the retreat. A double hit is registered.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Award the hit to X only",
+        "explanation": "Incorrect. A hit by a fencer who leaves the piste with one foot is valid if the action started before 'Halt!'. [See t.33.3]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Award both hits",
+        "explanation": "Correct. A hit scored by a fencer who leaves the piste with one foot only is valid, provided the action was started before 'Halt!'. [See t.33.3, t.92]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Annul both hits",
+        "explanation": "Incorrect. Both actions started before 'Halt!' and Y left the piste with only one foot. [See t.33.3]"
+      }
+    ],
+    "id": "a6eb87ee-e9e6-4060-be46-4a199233e839"
+  },
+  {
+    "question": "Fencer X has been hit by Fencer Y without a hit registering for X. X presents the weapon for testing at once, and the Referee finds X's bodywire unplugged at the back, with the security device missing.",
+    "answers": [
+      {
+        "isCorrect": true,
+        "text": "Annul Y's hit",
+        "explanation": "Correct. An unplugged bodywire normally cannot justify annulment, but if the required security device is missing or not working and the plug at the back has come unplugged, the hit is annulled. [See t.95.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Award Y's hit",
+        "explanation": "Incorrect. Without a working security device, a hit registered when the back plug is unplugged is annulled. [See t.95.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Plug the bodywire back into the spool and continue the test",
+        "explanation": "Incorrect. The fault is already established and the equipment must not be changed during testing. [See t.56.2, t.95.1]"
+      }
+    ],
+    "id": "279ff2d7-736b-4ac1-aca0-29625d9f56e4"
+  },
+  {
+    "question": "Fencer X has been hit by Fencer Y without a hit registering for X. X presents the weapon for testing at once, and the Referee finds X's bodywire unplugged at the back, although the security device is present and working.",
+    "answers": [
+      {
+        "isCorrect": false,
+        "text": "Annul Y's hit",
+        "explanation": "Incorrect. With a working security device, an unplugged bodywire cannot justify annulling the hit. [See t.95.1]"
+      },
+      {
+        "isCorrect": true,
+        "text": "Award Y's hit",
+        "explanation": "Correct. Incidents caused by the competitor's bodywire being unplugged cannot justify annulling the hit; the exception only applies when the security device is missing or not working. [See t.95.1]"
+      },
+      {
+        "isCorrect": false,
+        "text": "Plug the bodywire back into the spool and continue the test",
+        "explanation": "Incorrect. The cause is the fencer's own unplugged bodywire, which cannot justify annulment. [See t.95.1]"
+      }
+    ],
+    "id": "b65d5048-ffe1-47b2-8887-823ae7d2b3fb"
   }
 ]

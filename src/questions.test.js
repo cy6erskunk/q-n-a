@@ -47,7 +47,7 @@ describe('public/questions.json', () => {
             expect(a.text.trim()).not.toBe('');
             expect(a.explanation.trim()).not.toBe('');
         }
-        const texts = q.answers.map(a => normalize(a.text));
+        const texts = q.answers.map(a => a.text.trim().toLowerCase());
         expect(new Set(texts).size).toBe(texts.length);
     });
 
