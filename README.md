@@ -8,12 +8,15 @@ Run `npx playwright test` to click through the basic scenarios using [Playwright
 
 ## Rules
 
-Technical and organisation rules live as markdown in `docs/rules/`. At build time the Vite plugin in `vite.config.js` renders them (via `src/rulesPages.js`) into HTML pages, published with table of contents and index; with `npm run dev` they are served at `/rules/*.html` too:
+Technical, organisation and material rules live as markdown in `docs/rules/`. At build time the Vite plugin in `vite.config.js` renders them (via `src/rulesPages.js`) into HTML pages, published with table of contents and index; with `npm run dev` they are served at `/rules/*.html` too:
 - [Technical rules](https://cyberskunk.xyz/q-n-a/rules/Technical_rules.html)
     - [ToC](https://cyberskunk.xyz/q-n-a/rules/Technical_rules__toc.html)
     - [Index](https://cyberskunk.xyz/q-n-a/rules/Technical_rules__index.html)
 - [Organisation rules](https://cyberskunk.xyz/q-n-a/rules/Organisation_rules.html)
     - [ToC](https://cyberskunk.xyz/q-n-a/rules/Organisation_rules__toc.html)
     - [Index](https://cyberskunk.xyz/q-n-a/rules/Organisation_rules__index.html)
+- [Material rules](https://cyberskunk.xyz/q-n-a/rules/Material_rules.html)
+    - [ToC](https://cyberskunk.xyz/q-n-a/rules/Material_rules__toc.html)
+    - [Index](https://cyberskunk.xyz/q-n-a/rules/Material_rules__index.html)
 
 Technical rules have every article linkable with `#t.XXX`, e.g. [t.66](https://cyberskunk.xyz/q-n-a/rules/Technical_rules.html#t66)

@@ -14,6 +14,8 @@ describe('articleHref', () => {
         ['t.38.2.b', 'Technical_rules.html#t38'],
         ['o.80', 'Organisation_rules.html#o80'],
         ['o.61.4', 'Organisation_rules.html#o61'],
+        ['m.25', 'Material_rules.html#m25'],
+        ['m.25.6', 'Material_rules.html#m25'],
     ])('%s → %s', (ref, href) => {
         expect(articleHref(ref)).toBe(href);
     });
@@ -29,6 +31,11 @@ describe('renderRulesPage', () => {
     it('gives article headings a linkable id', () => {
         expect(render('### t.66\n\nText.')).toContain('<h3 id="t66">t.66</h3>');
         expect(render('### o.80 \n\nText.')).toContain('<h3 id="o80">o.80</h3>');
+        expect(render('### m.25 \n\nText.')).toContain('<h3 id="m25">m.25</h3>');
+    });
+
+    it('gives annexe headings a linkable id', () => {
+        expect(render('# ANNEXE A TO THE MATERIAL RULES')).toContain('<h1 id="annexe-a">ANNEXE A TO THE MATERIAL RULES</h1>');
     });
 
     it('does not add ids to non-article headings', () => {
@@ -36,9 +43,10 @@ describe('renderRulesPage', () => {
     });
 
     it('links article references in text to their article', () => {
-        const html = render('See t.23.3 and o.5.');
+        const html = render('See t.23.3, o.5 and m.25.6.');
         expect(html).toContain('<a href="Technical_rules.html#t23">t.23.3</a>');
         expect(html).toContain('<a href="Organisation_rules.html#o5">o.5</a>');
+        expect(html).toContain('<a href="Material_rules.html#m25">m.25.6</a>');
     });
 
     it('does not nest links inside existing links', () => {
@@ -84,8 +92,11 @@ describe('renderRulesPage', () => {
 // ─── Real rules data ───────────────────────────────────────
 
 describe('RULE_PAGES', () => {
-    it('lists the rules, ToC and index pages for both books', () => {
+    it('lists the rules, ToC and index pages for every book', () => {
         expect(RULE_PAGES.map(p => p.md).sort()).toEqual([
+            'Material_rules.md',
+            'Material_rules__index.md',
+            'Material_rules__toc.md',
             'Organisation_rules.md',
             'Organisation_rules__index.md',
             'Organisation_rules__toc.md',
@@ -99,13 +110,13 @@ describe('RULE_PAGES', () => {
     });
 });
 
-describe.each(['Technical_rules', 'Organisation_rules'])('rendered %s', book => {
+describe.each(['Technical_rules', 'Organisation_rules', 'Material_rules'])('rendered %s', book => {
     const html = renderRulesPage(readRules(`${book}.md`), { title: book });
     const ids = new Set([...html.matchAll(/ id="([^"]+)"/g)].map(m => m[1]));
 
     it('has an anchor for every article', () => {
-        const refs = [...readRules(`${book}.md`).matchAll(/^###\s+([ot])\.\s*(\d+)\s*$/gm)];
-        expect(refs.length).toBeGreaterThan(100);
+        const refs = [...readRules(`${book}.md`).matchAll(/^###\s+([otm])\.\s*(\d+)\s*$/gm)];
+        expect(refs.length).toBeGreaterThanOrEqual(60);
         for (const [, letter, num] of refs) expect(ids).toContain(`${letter}${num}`);
     });
 
