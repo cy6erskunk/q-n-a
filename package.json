@@ -21,7 +21,7 @@
     "@playwright/test": "1.66.1",
     "@types/node": "26.6.6",
     "jsdom": "31.3.0",
-    "marked": "18.4.2",
+    "marked": "18.4.4",
     "vite": "8.4.5",
     "vitest": "5.1.2"
   }
